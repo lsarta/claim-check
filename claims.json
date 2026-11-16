@@ -62,5 +62,77 @@
     "value": "24.4",
     "unit": "percent",
     "quote": "The trade deficit jumped 24.4 percent in July."
+  },
+  {
+    "claim_id": "c9",
+    "capture_id": "census-nrc-2026-09",
+    "subject": "U.S. housing starts, September 2026 (annual rate)",
+    "value": "1,221,000",
+    "unit": "housing units",
+    "quote": "Privately-owned housing starts in September were at a seasonally adjusted annual rate of 1,221,000."
+  },
+  {
+    "claim_id": "c10",
+    "capture_id": "census-nrc-2026-09",
+    "subject": "Housing starts change vs. September 2025",
+    "value": "7.4",
+    "unit": "percent",
+    "quote": "is 7.4 percent (±11.5 percent)* below the September 2025 rate of 1,319,000"
+  },
+  {
+    "claim_id": "c11",
+    "capture_id": "census-nrc-2026-09",
+    "subject": "Building permits, September 2026 (annual rate)",
+    "value": "1,400,000",
+    "unit": "housing units",
+    "quote": "Privately-owned housing units authorized by building permits in September were at a seasonally adjusted annual rate of 1,400,000."
+  },
+  {
+    "claim_id": "c12",
+    "capture_id": "census-nrc-2026-09",
+    "subject": "Building permits change vs. September 2025",
+    "value": "3.0",
+    "unit": "percent",
+    "quote": "is 3.0 percent below the September 2025 rate of 1,444,000"
+  },
+  {
+    "claim_id": "c13",
+    "capture_id": "census-nrc-2026-09",
+    "subject": "Housing completions change vs. September 2025",
+    "value": "14.0",
+    "unit": "percent",
+    "quote": "is 14.0 percent (±11.1 percent) below the September 2025 rate of 1,386,000"
+  },
+  {
+    "claim_id": "c14",
+    "capture_id": "bea-income-2026-09",
+    "subject": "PCE price index, 12 months to September 2026",
+    "value": "3.6",
+    "unit": "percent",
+    "quote": "From the same month one year ago, the PCE price index for September increased 3.6 percent."
+  },
+  {
+    "claim_id": "c15",
+    "capture_id": "bea-income-2026-09",
+    "subject": "Core PCE price index, 12 months to September 2026",
+    "value": "3.1",
+    "unit": "percent",
+    "quote": "Excluding food and energy, the PCE price index increased 3.1 percent from one year ago."
+  },
+  {
+    "claim_id": "c16",
+    "capture_id": "bea-income-2026-09",
+    "subject": "PCE price index, monthly change September 2026",
+    "value": "0.5",
+    "unit": "percent",
+    "quote": "From the preceding month, the PCE price index for September increased 0.5 percent."
+  },
+  {
+    "claim_id": "c17",
+    "capture_id": "fomc-2026-10",
+    "subject": "FOMC vote, October 2026 (votes in favor)",
+    "value": "10",
+    "unit": "votes",
+    "quote": "approved the following statement for release by a 10 – 2 vote"
   }
 ]
