@@ -62,5 +62,69 @@
     "value": "24.4",
     "unit": "percent",
     "quote": "The trade deficit jumped 24.4 percent in July."
+  },
+  {
+    "claim_id": "c9",
+    "capture_id": "bea-income-2026-10",
+    "subject": "U.S. PCE price index, October 2026, 12-month change",
+    "value": "3.8",
+    "unit": "percent",
+    "quote": "From the same month one year ago, the PCE price index for October increased 3.8 percent."
+  },
+  {
+    "claim_id": "c10",
+    "capture_id": "bea-income-2026-10",
+    "subject": "U.S. core PCE price index (excl. food and energy), October 2026, 12-month change",
+    "value": "3.3",
+    "unit": "percent",
+    "quote": "Excluding food and energy, the PCE price index increased 3.3 percent from one year ago."
+  },
+  {
+    "claim_id": "c11",
+    "capture_id": "bea-income-2026-10",
+    "subject": "U.S. PCE price index, October 2026, monthly change",
+    "value": "0.3",
+    "unit": "percent",
+    "quote": "From the preceding month, the PCE price index for October increased 0.3 percent."
+  },
+  {
+    "claim_id": "c12",
+    "capture_id": "fomc-2026-10",
+    "subject": "Federal funds target range upper bound, Oct 2026 FOMC",
+    "value": "4",
+    "unit": "percent",
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent"
+  },
+  {
+    "claim_id": "c13",
+    "capture_id": "census-nrc-2026-10",
+    "subject": "U.S. housing starts, October 2026 (seasonally adjusted annual rate)",
+    "value": "1,309,000",
+    "unit": "housing units",
+    "quote": "Privately-owned housing starts in October were at a seasonally adjusted annual rate of 1,309,000."
+  },
+  {
+    "claim_id": "c14",
+    "capture_id": "census-nrc-2026-10",
+    "subject": "U.S. building permits, October 2026, change from September",
+    "value": "7.4",
+    "unit": "percent",
+    "quote": "Privately-owned housing units authorized by building permits in October were at a seasonally adjusted annual rate of 1,295,000. This is 7.4 percent below the revised September rate of 1,398,000"
+  },
+  {
+    "claim_id": "c15",
+    "capture_id": "census-nrc-2026-10",
+    "subject": "U.S. building permits, October 2026, change from a year earlier",
+    "value": "8.7",
+    "unit": "percent",
+    "quote": "and is 8.7 percent below the October 2025 rate of 1,418,000."
+  },
+  {
+    "claim_id": "c16",
+    "capture_id": "census-nrc-2026-10",
+    "subject": "U.S. housing completions, October 2026, change from a year earlier",
+    "value": "10.4",
+    "unit": "percent",
+    "quote": "is 10.4 percent (±11.6 percent)* below the October 2025 rate of 1,419,000."
   }
 ]

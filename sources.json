@@ -31,5 +31,38 @@
     "file": "captures/bea-trade-2026-07.txt",
     "captured_on": "2026-10-03",
     "sha256": "9c3ecd34ded2090a1069890ae6b4f158c3913447ed3486d92e667b576afa2cd9"
+  },
+  {
+    "id": "bea-income-2026-10",
+    "title": "Personal Income and Outlays, October 2026 | U.S. Bureau of Economic Analysis (BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "method": "fetched",
+    "kept_from": "EMBARGOED UNTIL",
+    "kept_to": "Table 2.8.11",
+    "file": "captures/bea-income-2026-10.txt",
+    "captured_on": "2026-11-30",
+    "sha256": "279aae6da148d28ad977f756c0719331fd713aafe5386447ec17374390c38563"
+  },
+  {
+    "id": "fomc-2026-10",
+    "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "method": "fetched",
+    "kept_from": "October 28, 2026",
+    "kept_to": "Last Update",
+    "file": "captures/fomc-2026-10.txt",
+    "captured_on": "2026-11-30",
+    "sha256": "1e3afe111cf3a857d58a6e57a4661a748fbd7683aa5a821a8c5ecd47d83b36a3"
+  },
+  {
+    "id": "census-nrc-2026-10",
+    "title": "New Residential Construction Press Release",
+    "url": "https://www.census.gov/construction/nrc/current/index.html",
+    "method": "fetched",
+    "kept_from": "Privately-owned housing units authorized",
+    "kept_to": "Additional Release Materials",
+    "file": "captures/census-nrc-2026-10.txt",
+    "captured_on": "2026-11-30",
+    "sha256": "740116bcb935f7e813921fd91036a8775fa9afadb23f31ec44314bd009199cac"
   }
 ]
