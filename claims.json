@@ -62,5 +62,77 @@
     "value": "24.4",
     "unit": "percent",
     "quote": "The trade deficit jumped 24.4 percent in July."
+  },
+  {
+    "claim_id": "c9",
+    "capture_id": "census-nrc-2026-11",
+    "subject": "U.S. housing starts, November 2026",
+    "value": "1,191,000",
+    "unit": "units (seasonally adjusted annual rate)",
+    "quote": "Privately-owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000."
+  },
+  {
+    "claim_id": "c10",
+    "capture_id": "census-nrc-2026-11",
+    "subject": "Housing starts change vs. October 2026",
+    "value": "7.1",
+    "unit": "percent",
+    "quote": "This is 7.1 percent (±12.6 percent)* below the revised October estimate of 1,282,000"
+  },
+  {
+    "claim_id": "c11",
+    "capture_id": "census-nrc-2026-11",
+    "subject": "Housing starts change vs. November 2025",
+    "value": "9.7",
+    "unit": "percent",
+    "quote": "is 9.7 percent (±11.9 percent)* below the November 2025 rate of 1,319,000."
+  },
+  {
+    "claim_id": "c12",
+    "capture_id": "census-nrc-2026-11",
+    "subject": "Building permits change vs. October 2026",
+    "value": "8.2",
+    "unit": "percent",
+    "quote": "This is 8.2 percent below the revised October rate of 1,297,000"
+  },
+  {
+    "claim_id": "c13",
+    "capture_id": "census-nrc-2026-11",
+    "subject": "Housing completions change vs. October 2026",
+    "value": "12.4",
+    "unit": "percent",
+    "quote": "This is 12.4 percent (±9.1 percent) below the revised October estimate of 1,266,000"
+  },
+  {
+    "claim_id": "c14",
+    "capture_id": "bea-income-2026-10",
+    "subject": "PCE price index, 12 months to October 2026",
+    "value": "3.8",
+    "unit": "percent",
+    "quote": "From the same month one year ago, the PCE price index for October increased 3.8 percent."
+  },
+  {
+    "claim_id": "c15",
+    "capture_id": "bea-income-2026-10",
+    "subject": "Core PCE price index, 12 months to October 2026",
+    "value": "3.3",
+    "unit": "percent",
+    "quote": "Excluding food and energy, the PCE price index increased 3.3 percent from one year ago."
+  },
+  {
+    "claim_id": "c16",
+    "capture_id": "bea-income-2026-10",
+    "subject": "PCE price index, monthly change October 2026",
+    "value": "0.3",
+    "unit": "percent",
+    "quote": "From the preceding month, the PCE price index for October increased 0.3 percent."
+  },
+  {
+    "claim_id": "c17",
+    "capture_id": "fomc-2026-12",
+    "subject": "Federal funds target range raise, Dec 2026",
+    "value": "1/4",
+    "unit": "percentage point",
+    "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent"
   }
 ]
